@@ -1,7 +1,7 @@
 """
 Maze Runner 3D - A Panda3D Game
 Author: Usman Sandhu
-GitHub: usmansandhu_1
+GitHub: Usman-Riaz_Sindhu
 
 Navigate through a 3D maze and reach the goal before time runs out!
 Controls: WASD to move, Mouse to look around, R to restart, ESC to quit
